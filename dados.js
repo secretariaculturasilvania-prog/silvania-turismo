@@ -1,0 +1,253 @@
+/* =====================================================================
+   DADOS DO SITE — TURISMO EM SILVÂNIA
+   Para adicionar um atrativo, evento, restaurante ou hotel, copie um
+   bloco existente, cole logo abaixo (com vírgula) e edite os textos.
+   Não precisa mexer em mais nenhum arquivo.
+   Fotos: envie o arquivo para a MESMA pasta do index.html (sem subpastas),
+   com exatamente o nome indicado em "foto".
+
+   CAMPOS OPCIONAIS de cada atrativo, restaurante e hotel:
+     telefone: "(62) 3332-0000"        -> vira o botão "Ligar agora"
+     whatsapp: "(62) 99999-9999"       -> vira o botão do WhatsApp
+     email:    "contato@exemplo.com"   -> só nos atrativos
+     lat: "-00.0000", lng: "-00.0000"  -> localização exata no mapa (use a coordenada real)
+     mapa: "https://maps.app.goo.gl/..." -> ou cole o link do Google Maps (tem prioridade)
+
+   ATENÇÃO: use sempre aspas retas ("), mantenha a vírgula no fim de cada linha
+   e as chaves { } de cada bloco. Aspas curvas ou vírgula faltando quebram o site.
+   ===================================================================== */
+window.SITE_DATA = {
+
+  site: {
+    nome: "Turismo em Silvânia",
+    portal: "https://silvania.go.gov.br",
+    enderecoPrefeitura: "Praça do Rosário, Centro — Silvânia/GO",
+    responsavel: "Preencher: nome da entidade responsável por este site",
+    coordenadas: "16°40′S 48°35′O",
+
+    /* Contato do rodapé: só aparece o que estiver preenchido */
+    contato: {
+      telefone:  "",   // ex.: "(62) 3332-0000"
+      whatsapp:  "",   // ex.: "(62) 99999-9999"
+      email:     "",   // ex.: "turismo@exemplo.gov.br"
+      instagram: "",   // ex.: "https://instagram.com/perfil"
+      horario:   ""    // ex.: "Segunda a sexta, 8h às 17h"
+    }
+  },
+
+  /* Números rápidos mostrados logo abaixo do banner */
+  destaques: [
+    { valor: "≈ 85 km", rotulo: "de Goiânia" },
+    { valor: "1774",    rotulo: "descoberta do ouro no Arraial do Bonfim" },
+    { valor: "1930",    rotulo: "inauguração da Estação Ferroviária" },
+    { valor: "486 ha",  rotulo: "de Cerrado na Floresta Nacional" }
+  ],
+
+  /* Categorias do filtro "O que visitar" */
+  categorias: [
+    { id: "natureza",   nome: "Natureza",              icone: "folha" },
+    { id: "patrimonio", nome: "História e patrimônio", icone: "igreja" },
+    { id: "cultura",    nome: "Cultura e tradições",   icone: "estrela" },
+    { id: "lazer",      nome: "Lazer",                 icone: "agua" }
+  ],
+
+  /* ---------------------------- ATRATIVOS ---------------------------- */
+  pontos: [
+    {
+      id: "floresta-nacional",
+      nome: "Floresta Nacional de Silvânia",
+      categoria: "natureza",
+      resumo: "Cerca de 486 hectares de Cerrado e mata de galeria, com trilhas, lago e observação de aves.",
+      descricao: [
+        "Unidade de conservação federal administrada pelo ICMBio, a Floresta Nacional de Silvânia protege uma área de Cerrado e matas de galeria — um refúgio para caminhar, descansar e observar a natureza.",
+        "A estrutura inclui duas trilhas (de cerca de 1 km e 2,5 km), um pequeno lago artificial com pontes, mesas, bancos e sanitários. Há ainda biblioteca e viveiro de mudas.",
+        "Para quem gosta de observação de aves, mais de 240 espécies já foram registradas na região."
+      ],
+      info: [
+        { rotulo: "Onde fica",  valor: "Antiga Estrada Silvânia–Leopoldo de Bulhões, km 7,5 (zona rural)" },
+        { rotulo: "Visitação",  valor: "Gratuita, porém controlada: entre em contato com a administração antes de ir" }
+      ],
+      telefone: "(62) 9221-4407",
+      email: "florestasilvania.go@icmbio.gov.br",
+      foto: "floresta-nacional.jpg"
+    },
+    {
+      id: "estacao-ferroviaria",
+      nome: "Estação Ferroviária (Caturama)",
+      categoria: "patrimonio",
+      resumo: "Inaugurada em 1930 com a Estrada de Ferro de Goiás, hoje abriga o acervo histórico e cultural da cidade.",
+      descricao: [
+        "A chegada dos trilhos, em 1930, levou desenvolvimento e novas oportunidades a Silvânia e a toda a região conhecida hoje como Região Turística da Estrada de Ferro.",
+        "Restaurada em 2013, a estação abriga o Acervo Histórico e Cultural do município e uma biblioteca, além de receber festas e eventos da cidade."
+      ],
+      info: [
+        { rotulo: "Onde fica", valor: "Av. Dom Bôsco, bairro Nossa Senhora de Fátima" },
+        { rotulo: "Visitação", valor: "De segunda a sexta-feira (confirme os horários antes de ir)" }
+      ],
+      foto: "estacao-ferroviaria.jpg"
+    },
+    {
+      id: "igreja-sao-sebastiao",
+      nome: "Igreja de São Sebastião",
+      categoria: "patrimonio",
+      resumo: "Construída por volta de 1870 por mãos escravizadas; tombada como patrimônio municipal e estadual.",
+      descricao: [
+        "Uma das construções mais simbólicas do patrimônio histórico de Silvânia, a igreja foi erguida por pessoas escravizadas por volta de 1870.",
+        "É tombada como patrimônio histórico municipal e estadual e faz parte do conjunto que preserva a memória colonial da cidade."
+      ],
+      info: [
+        { rotulo: "Onde fica", valor: "Praça São Sebastião, bairro São Sebastião" }
+      ],
+      foto: "igreja-sao-sebastiao.jpg"
+    },
+    {
+      id: "igreja-do-rosario",
+      nome: "Igreja do Rosário",
+      categoria: "patrimonio",
+      resumo: "No coração do Centro, junto à praça que dá nome ao largo principal da cidade.",
+      descricao: [
+        "Localizada no Centro, a Igreja do Rosário faz parte do roteiro de caminhada pelo centro histórico, ao lado da Praça do Rosário.",
+        "Texto a completar: acrescente aqui a história da igreja, datas e curiosidades."
+      ],
+      info: [
+        { rotulo: "Onde fica", valor: "Rua Senador Canedo, Centro" }
+      ],
+      foto: "igreja-do-rosario.jpg"
+    },
+    {
+      id: "igreja-do-bonfim",
+      nome: "Igreja do Bonfim",
+      categoria: "patrimonio",
+      resumo: "Patrimônio ligado ao Arraial do Bonfim, nome original da cidade nascida do ouro.",
+      descricao: [
+        "Silvânia nasceu como Arraial do Bonfim, a partir da descoberta de ouro em 1774. A Igreja do Bonfim é citada entre os marcos arquitetônicos que testemunharam a história da cidade.",
+        "Texto a completar: acrescente aqui endereço, datas e horários de visitação."
+      ],
+      info: [
+        { rotulo: "Onde fica", valor: "Endereço a confirmar" }
+      ],
+      foto: "igreja-do-bonfim.jpg"
+    },
+    {
+      id: "centro-historico",
+      nome: "Centro Histórico e Praça Rui Barbosa",
+      categoria: "patrimonio",
+      resumo: "Passeio a pé pela arquitetura colonial preservada e pelo ponto de encontro da cidade.",
+      descricao: [
+        "O centro de Silvânia preserva a arquitetura colonial dos tempos do ouro. Caminhar entre praças, igrejas e casarões é a melhor forma de sentir a história da cidade.",
+        "A Praça Rui Barbosa é ponto de encontro de moradores e visitantes — um bom lugar para uma pausa durante o passeio."
+      ],
+      info: [
+        { rotulo: "Onde fica", valor: "Centro" }
+      ],
+      foto: "centro-historico.jpg"
+    },
+    {
+      id: "cavalhadas-silvania",
+      nome: "Cavalhadas de Silvânia",
+      categoria: "cultura",
+      resumo: "Tradição equestre retomada em 2024, com a festa realizada em setembro.",
+      descricao: [
+        "As Cavalhadas são uma encenação equestre tradicional em Goiás, que reúne cavaleiros, música e a participação de toda a comunidade.",
+        "Em Silvânia a tradição foi retomada em 2024 e a festa acontece em setembro.",
+        "Texto a revisar: confirme o texto final e as datas com a organização antes de publicar."
+      ],
+      info: [
+        { rotulo: "Quando",    valor: "Setembro (datas a confirmar a cada ano)" }
+      ],
+      foto: "cavalhadas-silvania.jpg"
+    },
+    {
+      id: "lago-santo-antonio",
+      nome: "Lago Santo Antônio e Pedrinhas",
+      categoria: "lazer",
+      resumo: "Área de lazer ao ar livre nos bairros Santo Antônio e Pedrinhas.",
+      descricao: [
+        "Espaço para passeio e lazer junto à água, frequentado pelos moradores da cidade.",
+        "Texto a completar: acrescente aqui como chegar, estrutura e melhores horários."
+      ],
+      info: [
+        { rotulo: "Onde fica", valor: "Bairros Santo Antônio e Pedrinhas" }
+      ],
+      foto: "lago-santo-antonio.jpg"
+    }
+  ],
+
+  /* ----------------------------- EVENTOS ----------------------------- */
+  eventos: [
+    { mes: "Fevereiro",        nome: "Carnaval — Bloco do ID" },
+    { mes: "Março ou abril",   nome: "Semana Santa", nota: "Missas, procissões e os cantos da Verônica e do Perdão" },
+    { mes: "Junho / julho",    nome: "Pamonhada na Estação" },
+    { mes: "Julho",            nome: "Encontro de Folias" },
+    { mes: "Agosto",           nome: "Baile dos Anos 60" },
+    { mes: "Setembro",         nome: "Festa Literária de Silvânia" },
+    { mes: "Setembro",         nome: "Festa das Cavalhadas de Silvânia", nota: "Datas a confirmar" },
+    { mes: "Outubro",          nome: "Festival Gastronômico de Silvânia (Caturama)" },
+    { mes: "Novembro e dezembro", nome: "Natal Luz" },
+    { mes: "Dezembro",         nome: "Cantada de Natal" }
+  ],
+  outrasFestas: [
+    "ExpoAgro", "Folia do Divino Pai Eterno", "Festa de São Sebastião",
+    "Aniversário da Cidade", "Cavalgada das Mulheres"
+  ],
+
+  /* ------------------------- ONDE COMER ------------------------------ */
+  comer: [
+    { nome: "Churrascaria O Costelão", tipo: "Self-service por quilo",
+      detalhe: "Terça a domingo, 11h às 14h. Quintas à noite (18h–22h): sushi.",
+      endereco: "Parque Anchieta", telefone: "(62) 99674-7171" },
+    { nome: "Restaurante Tradição", tipo: "Comida caseira",
+      endereco: "Rua Xavier de Almeida, Centro", telefone: "(62) 3332-3015" },
+    { nome: "Restaurante Familiar", tipo: "Comida variada",
+      endereco: "Av. Dom Bôsco, Nossa Sra. de Fátima", telefone: "(62) 3332-3337" },
+    { nome: "Villa Bistrô", tipo: "Cafés especiais, cervejas artesanais e pratos à la carte",
+      endereco: "Rua Senador Canedo, Centro", telefone: "(62) 98546-5084" },
+    { nome: "Italiani's Gourmet", tipo: "Massas",
+      endereco: "Rua Senador Canedo", telefone: "(62) 99962-7179" },
+    { nome: "Malttus", tipo: "Pratos à la carte",
+      endereco: "Praça do Rosário", telefone: "(62) 99629-6611" },
+    { nome: "Simprão Caldos", tipo: "Caldos, hambúrgueres, crepes, tapiocas e sucos",
+      detalhe: "Quarta a segunda, 19h às 23h.",
+      endereco: "Rua 06, nº 125, Nossa Sra. de Fátima", telefone: "(62) 99996-0371" },
+    { nome: "De Paula Sanduicheria", tipo: "Sanduíches feitos na hora",
+      endereco: "Praça Celso Silva", telefone: "(62) 99806-5174" },
+    { nome: "Fribom Sorvetes e Pizzaria", tipo: "Sorvetes, milk-shakes, açaí e pizzas",
+      endereco: "Av. Mário Ferreira", telefone: "(62) 3332-3032" },
+    { nome: "LS Pizzaria", tipo: "Pizzas salgadas e doces",
+      endereco: "Av. Padre Leandro Caliman", telefone: "(62) 99998-3070" },
+    { nome: "Restaurante e Lanchonete Quilombo", tipo: "Salgados, bolos, pamonha e pratos salgados",
+      endereco: "GO-010", telefone: "(62) 3332-9017" }
+  ],
+
+  /* ------------------------- ONDE FICAR ------------------------------ */
+  ficar: [
+    { nome: "Astros Hotel", detalhe: "32 leitos, ar-condicionado, Wi-Fi, estacionamento coberto e café da manhã.",
+      endereco: "Av. Mário Ferreira, 188, Setor Central", telefone: "(62) 3332-3111" },
+    { nome: "Hotel Dom Bosco", detalhe: "26 leitos, quarto adaptado, ar-condicionado, estacionamento e café da manhã.",
+      endereco: "Av. Dom Bosco, Residencial Anchieta", telefone: "(62) 3332-1702" },
+    { nome: "Hotel Rio Vermelho", detalhe: "25 leitos, ar-condicionado ou ventilador e café da manhã.",
+      endereco: "Rua 07, nº 29, Nossa Sra. de Fátima", telefone: "(62) 3332-2318" },
+    { nome: "Pousada Corumbá", detalhe: "10 leitos, acomodações simples, com pão e café da manhã.",
+      endereco: "Av. Mário Ferreira, Centro", telefone: "(62) 3332-1403" }
+  ],
+
+  /* ------------------------- COMO CHEGAR ----------------------------- */
+  chegar: {
+    distancias: [
+      { de: "Goiânia",  km: "cerca de 85 km" },
+      { de: "Brasília", km: "cerca de 180 km" }
+    ],
+    rodovias: "GO-139, GO-147, GO-390 e GO-437",
+    texto: "Silvânia fica na Região Turística da Estrada de Ferro e é atendida por quatro rodovias estaduais. A cidade também é servida pela Ferrovia Centro-Atlântica.",
+    mapa: "https://www.google.com/maps/search/?api=1&query=Silv%C3%A2nia+GO"
+  },
+
+  /* --------------------------- GALERIA ------------------------------- */
+  /* Exemplo: { src: "galeria-01.jpg", legenda: "Estação Ferroviária ao entardecer" } */
+  galeria: [],
+
+  /* ---------------------------- VÍDEOS ------------------------------- */
+  /* Hospede o vídeo no YouTube (gratuito) e informe só o código do vídeo.
+     Exemplo: { titulo: "Silvânia vista de cima", youtube: "dQw4w9WgXcQ" } */
+  videos: []
+};
