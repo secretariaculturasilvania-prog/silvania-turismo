@@ -129,18 +129,20 @@ window.SITE_DATA = {
       foto: "igreja-do-bonfim.jpg"
     },
     {
-      id: "centro-historico",
-      nome: "Centro Histórico e Praça Rui Barbosa",
-      categoria: "patrimonio",
-      resumo: "Passeio a pé pela arquitetura colonial preservada e pelo ponto de encontro da cidade.",
+      id: "casa-amarela",
+      nome: "Casa Amarela — Galeria Escola de Arte",
+      categoria: "cultura",
+      resumo: "Galeria Escola de Arte com acervo de artistas locais e de todo o estado de Goiás.",
       descricao: [
-        "O centro de Silvânia preserva a arquitetura colonial dos tempos do ouro. Caminhar entre praças, igrejas e casarões é a melhor forma de sentir a história da cidade.",
-        "A Praça Rui Barbosa é ponto de encontro de moradores e visitantes — um bom lugar para uma pausa durante o passeio."
+        "A Casa Amarela conta com um acervo que valoriza a identidade cultural de Silvânia: obras de artistas locais como Zé Cidadão e Natalino, além de produções de artistas populares da região.",
+        "O público pode apreciar pinturas em tela, esculturas em madeira, peças em argila e trabalhos de diversos artistas de Goiás."
       ],
       info: [
-        { rotulo: "Onde fica", valor: "Centro" }
+        { rotulo: "O que ver", valor: "Pinturas em tela, esculturas em madeira e peças em argila" },
+        { rotulo: "Onde fica", valor: "Veja a rota no mapa" }
       ],
-      foto: "centro-historico.jpg"
+      mapa: "https://maps.app.goo.gl/ista1UfTtBbBdPHx9",
+      foto: "casa-amarela.jpg"
     },
     {
       id: "cavalhadas-silvania",
