@@ -163,13 +163,14 @@ window.SITE_DATA = {
       id: "bloco-do-id",
       nome: "Bloco do ID",
       categoria: "cultura",
-      resumo: "Festa tradicional do Carnaval de Silvânia.",
+      resumo: "Carnaval fora de época de Silvânia, realizado desde 2014, que homenageia pessoas importantes da comunidade.",
       descricao: [
-        "O Bloco do ID é uma festa tradicional de Silvânia, realizada no período do Carnaval.",
-        "Texto a completar: conte aqui a história do bloco, o significado do nome, o percurso e o horário."
+        "O Bloco do ID é um carnaval fora de época, realizado em Silvânia desde 2014. Nasceu em 2013, de uma conversa entre amigos, com o desejo de criar um carnaval diferente: um bloco que desce a avenida principal da cidade cantando e dançando a própria música e a própria história.",
+        "O nome é uma homenagem ao ID, querido por todos que o conhecem e lembrado como uma pessoa pura, \"adulta com mente de criança\". Um nome curto, fácil de guardar e ligado a uma causa nobre.",
+        "A cada edição o bloco homenageia uma pessoa importante para a comunidade, alternando entre homem e mulher, e cria uma marchinha e um boneco para o homenageado."
       ],
       info: [
-        { rotulo: "Quando", valor: "Carnaval (datas a confirmar a cada ano)" }
+        { rotulo: "Quando", valor: "Maio de 2027 (dia a confirmar)" }
       ],
       foto: "bloco-do-id.jpg"
     },
@@ -191,8 +192,8 @@ window.SITE_DATA = {
 
   /* ----------------------------- EVENTOS ----------------------------- */
   eventos: [
-    { mes: "Fevereiro",        nome: "Carnaval — Bloco do ID" },
     { mes: "Março ou abril",   nome: "Semana Santa", nota: "Missas, procissões e os cantos da Verônica e do Perdão" },
+    { mes: "Maio",             nome: "Carnaval fora de época — Bloco do ID", nota: "Edição de 2027 em maio; dia a confirmar" },
     { mes: "Junho / julho",    nome: "Pamonhada na Estação" },
     { mes: "Julho",            nome: "Encontro de Folias" },
     { mes: "Agosto",           nome: "Baile dos Anos 60" },
