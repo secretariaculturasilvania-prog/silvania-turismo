@@ -160,6 +160,20 @@ window.SITE_DATA = {
       foto: "cavalhadas-silvania.jpg"
     },
     {
+      id: "bloco-do-id",
+      nome: "Bloco do ID",
+      categoria: "cultura",
+      resumo: "Festa tradicional do Carnaval de Silvânia.",
+      descricao: [
+        "O Bloco do ID é uma festa tradicional de Silvânia, realizada no período do Carnaval.",
+        "Texto a completar: conte aqui a história do bloco, o significado do nome, o percurso e o horário."
+      ],
+      info: [
+        { rotulo: "Quando", valor: "Carnaval (datas a confirmar a cada ano)" }
+      ],
+      foto: "bloco-do-id.jpg"
+    },
+    {
       id: "lago-santo-antonio",
       nome: "Lago Santo Antônio e Pedrinhas",
       categoria: "lazer",
