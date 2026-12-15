@@ -32,6 +32,7 @@ window.SITE_DATA = {
        "posCel" = o mesmo, para o celular. Os dois são opcionais. */
     banner: [
       { foto: "hero.jpg", pos: "0% center", posCel: "66% center" },
+      { foto: "lago-santo-antonio.jpg", pos: "center 55%", posCel: "88% center" },
       { foto: "igreja-do-rosario.jpg" },
       { foto: "floresta-nacional.jpg" },
       { foto: "estacao-ferroviaria.jpg" },
