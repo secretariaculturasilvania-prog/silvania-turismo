@@ -35,8 +35,7 @@ window.SITE_DATA = {
       { foto: "igreja-do-rosario.jpg" },
       { foto: "floresta-nacional.jpg" },
       { foto: "estacao-ferroviaria.jpg" },
-      { foto: "igreja-sao-sebastiao.jpg" },
-      { foto: "lago-santo-antonio.jpg" }
+      { foto: "igreja-sao-sebastiao.jpg" }
     ],
 
     /* Contato do rodapé: só aparece o que estiver preenchido */
