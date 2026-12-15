@@ -25,6 +25,20 @@ window.SITE_DATA = {
     responsavel: "Preencher: nome da entidade responsável por este site",
     coordenadas: "16°40′S 48°35′O",
 
+    /* Banner da página inicial: as imagens passam sozinhas, uma a cada 6 segundos.
+       Envie as fotos para a MESMA pasta do index.html. Foto que não existir é ignorada.
+       Para trocar, acrescentar ou tirar, é só mexer nesta lista (use o nome exato do arquivo).
+       "pos" = parte da foto que fica em evidência, no computador (ex.: "70% center").
+       "posCel" = o mesmo, para o celular. Os dois são opcionais. */
+    banner: [
+      { foto: "hero.jpg", pos: "0% center", posCel: "66% center" },
+      { foto: "igreja-do-rosario.jpg" },
+      { foto: "floresta-nacional.jpg" },
+      { foto: "estacao-ferroviaria.jpg" },
+      { foto: "igreja-sao-sebastiao.jpg" },
+      { foto: "lago-santo-antonio.jpg" }
+    ],
+
     /* Contato do rodapé: só aparece o que estiver preenchido */
     contato: {
       telefone:  "",   // ex.: "(62) 3332-0000"
@@ -127,6 +141,20 @@ window.SITE_DATA = {
         { rotulo: "Onde fica", valor: "Endereço a confirmar" }
       ],
       foto: "igreja-do-bonfim.jpg"
+    },
+    {
+      id: "biblioteca-municipal",
+      nome: "Biblioteca Municipal Coronel Pirineus",
+      categoria: "patrimonio",
+      resumo: "Importante espaço cultural e histórico de Silvânia, na Avenida Dona Luiza, ao lado do Banco Itaú.",
+      descricao: [
+        "A Biblioteca Municipal Coronel Pirineus é um importante espaço cultural e histórico de Silvânia."
+      ],
+      info: [
+        { rotulo: "Onde fica", valor: "Avenida Dona Luiza, Centro (ao lado do Banco Itaú)" }
+      ],
+      mapa: "https://maps.app.goo.gl/LFSTt61jDBWqk5yAA",
+      foto: "biblioteca-municipal.jpg"
     },
     {
       id: "casa-amarela",
