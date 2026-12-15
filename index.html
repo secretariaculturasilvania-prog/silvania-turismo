@@ -56,6 +56,9 @@
     <!-- ======= PÁGINA INICIAL ======= -->
     <div id="view-home">
       <section class="hero" id="inicio">
+        <!-- Imagens do banner: montadas pelo app.js a partir de site.banner (dados.js) -->
+        <div class="hero__slides" id="slides" aria-hidden="true"></div>
+        <div class="hero__veil" aria-hidden="true"></div>
         <div class="wrap hero__in">
           <p class="eyebrow">Conheça Silvânia</p>
           <h1>Aqui você encontra história, natureza do Cerrado e tradição no coração de Goiás.</h1>
@@ -64,6 +67,10 @@
             <a class="btn btn--accent" href="#visitar">Ver o que visitar</a>
             <a class="btn btn--ghost" href="#chegar">Como chegar</a>
           </div>
+        </div>
+        <div class="hero__ctrl" id="hero-ctrl" hidden>
+          <button class="hero__pause" id="hero-pause" type="button" aria-pressed="false" aria-label="Pausar a troca de imagens"></button>
+          <div class="hero__dots" id="hero-dots" role="group" aria-label="Escolher imagem do banner"></div>
         </div>
       </section>
 

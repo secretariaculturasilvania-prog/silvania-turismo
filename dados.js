@@ -25,18 +25,25 @@ window.SITE_DATA = {
     responsavel: "Preencher: nome da entidade responsável por este site",
     coordenadas: "16°40′S 48°35′O",
 
-    /* Banner da página inicial: as imagens passam sozinhas, uma a cada 6 segundos.
+    /* Banner da página inicial: as imagens passam sozinhas.
+       Tempo de cada imagem: mude o número em "bannerSegundos" logo abaixo (padrão 5).
        Envie as fotos para a MESMA pasta do index.html. Foto que não existir é ignorada.
        Para trocar, acrescentar ou tirar, é só mexer nesta lista (use o nome exato do arquivo).
        "pos" = parte da foto que fica em evidência, no computador (ex.: "70% center").
        "posCel" = o mesmo, para o celular. Os dois são opcionais. */
+    bannerSegundos: 5,
     banner: [
       { foto: "hero.jpg", pos: "0% center", posCel: "66% center" },
-      { foto: "lago-santo-antonio.jpg", pos: "center 55%", posCel: "88% center" },
-      { foto: "igreja-do-rosario.jpg" },
       { foto: "floresta-nacional.jpg" },
       { foto: "estacao-ferroviaria.jpg" },
-      { foto: "igreja-sao-sebastiao.jpg" }
+      { foto: "igreja-sao-sebastiao.jpg" },
+      { foto: "igreja-do-rosario.jpg" },
+      { foto: "igreja-do-bonfim.jpg" },
+      { foto: "biblioteca-municipal.jpg" },
+      { foto: "casa-amarela.jpg" },
+      { foto: "cavalhadas-silvania.jpg" },
+      /* { foto: "bloco-do-id.jpg" },   <- desativada: foto provisória (retrato). Para ligar, troque por uma foto horizontal e tire as barras */
+      { foto: "lago-santo-antonio.jpg", pos: "center 55%", posCel: "88% center" }
     ],
 
     /* Contato do rodapé: só aparece o que estiver preenchido */

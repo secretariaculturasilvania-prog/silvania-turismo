@@ -87,6 +87,85 @@
     $("#col-contato").hidden = li.length === 0;
   }
 
+  /* ---------- Banner da página inicial: imagens que passam sozinhas ----------
+     Lista em dados.js › site › banner. Imagens que não existirem são ignoradas.
+     Respeita "reduzir movimento" do aparelho e tem botão de pausa. */
+  function iniciarBanner() {
+    var lista = (D.site.banner && D.site.banner.length ? D.site.banner : ["hero.jpg"]).map(function (b) {
+      return typeof b === "string" ? { foto: b } : b;
+    });
+    var box = $("#slides"), ctrl = $("#hero-ctrl"), pontos = $("#hero-dots"), pausa = $("#hero-pause");
+    if (!box || !ctrl) return;
+    var seg = Number(D.site.bannerSegundos); if (!(seg >= 2)) seg = 5;
+    var TEMPO = seg * 1000, prontos = [], atual = null, timer = null;
+    var parado = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+
+    function indiceAtual() {
+      for (var k = 0; k < prontos.length; k++) if (prontos[k].el === atual) return k;
+      return -1;
+    }
+    function marcarPontos() {
+      var n = indiceAtual();
+      Array.prototype.forEach.call(pontos.children, function (p, k) {
+        if (k === n) p.setAttribute("aria-current", "true"); else p.removeAttribute("aria-current");
+      });
+    }
+    function mostrar(el) {
+      prontos.forEach(function (s) { s.el.classList.toggle("on", s.el === el); });
+      atual = el; marcarPontos();
+    }
+    function agendar() {
+      clearTimeout(timer); timer = null;
+      if (parado || prontos.length < 2) return;
+      timer = setTimeout(function () {
+        mostrar(prontos[(indiceAtual() + 1) % prontos.length].el);
+        agendar();
+      }, TEMPO);
+    }
+    function atualizarPausa() {
+      pausa.setAttribute("aria-pressed", parado ? "true" : "false");
+      pausa.setAttribute("aria-label", parado ? "Retomar a troca de imagens" : "Pausar a troca de imagens");
+    }
+    function refazerPontos() {
+      pontos.innerHTML = "";
+      prontos.forEach(function (s, k) {
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "hero__dot";
+        b.setAttribute("aria-label", "Mostrar imagem " + (k + 1) + " de " + prontos.length);
+        b.addEventListener("click", function () { mostrar(s.el); agendar(); });
+        pontos.appendChild(b);
+      });
+      ctrl.hidden = prontos.length < 2;
+      marcarPontos();
+    }
+    function adicionar(i, item) {
+      var el = document.createElement("div");
+      el.className = "hero__slide";
+      el.style.backgroundImage = 'url("' + encodeURI(item.foto) + '")';
+      if (item.pos) el.style.setProperty("--pos", item.pos);
+      if (item.posCel) el.style.setProperty("--pos-m", item.posCel);
+      prontos.push({ i: i, el: el });
+      prontos.sort(function (x, y) { return x.i - y.i; });
+      prontos.forEach(function (s) { box.appendChild(s.el); });
+      if (!atual) mostrar(el);
+      refazerPontos(); if (!timer) agendar();
+    }
+    function carregar(i, item) {
+      var im = new Image();
+      im.onload = function () { adicionar(i, item); };
+      im.src = item.foto;
+    }
+    pausa.addEventListener("click", function () { parado = !parado; atualizarPausa(); agendar(); });
+    atualizarPausa();
+
+    /* a primeira imagem entra já; as demais depois que a página terminar de carregar */
+    lista.forEach(function (item, i) {
+      if (i === 0) { carregar(i, item); return; }
+      var tarde = function () { setTimeout(function () { carregar(i, item); }, 500 + i * 300); };
+      if (document.readyState === "complete") tarde(); else window.addEventListener("load", tarde);
+    });
+  }
+
   function renderAcesso() {
     var itens = [
       { t: "O que visitar", h: "#visitar", i: "pin" },
@@ -284,7 +363,7 @@
   $("#busca").addEventListener("input", function () { termo = this.value; renderPontos(); });
 
   /* ---------- Início ---------- */
-  renderBasico(); renderAcesso(); renderExperiencias(); renderChips(); renderPontos();
+  renderBasico(); iniciarBanner(); renderAcesso(); renderExperiencias(); renderChips(); renderPontos();
   renderEventos(); renderListas(); renderChegar(); renderGaleria(); renderVideos();
   window.addEventListener("hashchange", rotear);
   if (/^#\/ponto\//.test(location.hash)) rotear();
