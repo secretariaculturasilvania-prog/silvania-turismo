@@ -42,7 +42,7 @@ window.SITE_DATA = {
       { foto: "biblioteca-municipal.jpg" },
       { foto: "casa-amarela.jpg" },
       { foto: "cavalhadas-silvania.jpg" },
-      /* { foto: "bloco-do-id.jpg" },   <- desativada: foto provisória (retrato). Para ligar, troque por uma foto horizontal e tire as barras */
+      { foto: "bloco-do-id.jpg", pos: "center 25%", posCel: "55% center" },
       { foto: "lago-santo-antonio.jpg", pos: "center 55%", posCel: "88% center" }
     ],
 
