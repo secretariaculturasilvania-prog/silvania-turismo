@@ -184,11 +184,14 @@ window.SITE_DATA = {
       id: "cavalhadas-silvania",
       nome: "Cavalhadas de Silvânia",
       categoria: "cultura",
-      resumo: "Tradição equestre retomada em 2024, com a festa realizada em setembro.",
+      resumo: "Depois de quase um século, as Cavalhadas voltaram a Silvânia: o embate entre Mouros e Cristãos, em setembro.",
       descricao: [
-        "As Cavalhadas são uma encenação equestre tradicional em Goiás, que reúne cavaleiros, música e a participação de toda a comunidade.",
-        "Em Silvânia a tradição foi retomada em 2024 e a festa acontece em setembro.",
-        "Texto a revisar: confirme o texto final e as datas com a organização antes de publicar."
+        "A retomada das Cavalhadas em Silvânia aconteceu em 2024, com uma apresentação simbólica das Cavalhadas de Luziânia.",
+        "Silvânia reviveu sua história!",
+        "Depois de quase um século, as Cavalhadas retornaram com toda a força da fé, da cultura e da tradição que marcam a identidade do nosso povo. Nos dias 20 e 21 de setembro, o Estádio Caixetão se transformou em um verdadeiro teatro a céu aberto, onde o embate entre Mouros e Cristãos emocionou gerações e uniu toda a cidade.",
+        "Foram dias de celebração, dedicação e orgulho silvaniense. As Cavalhadas 2025 mostraram que o passado continua vivo — e que essa tradição voltou para ficar.",
+        "Nossa gratidão especial ao Excelentíssimo Prefeito Carlos Mayer, pelo apoio incondicional e visão em prol da cultura silvaniense; ao Excelentíssimo Imperador das Cavalhadas 2025, Ricardo Guerra, pela liderança e dedicação que tornaram este sonho realidade; ao Secretário de Cultura, João Batista (Gargantinha), pela incansável atuação à frente desta grande realização; ao Rei Cristão Rodolfo Brandão e ao Rei Mouro Myke Ribeiro, que encabeçaram com bravura e emoção esse histórico resgate das Cavalhadas de Silvânia.",
+        "As Cavalhadas voltaram para ficar. E esse é o nosso presente para Silvânia e para as próximas gerações."
       ],
       info: [
         { rotulo: "Quando",    valor: "Setembro (datas a confirmar a cada ano)" }
