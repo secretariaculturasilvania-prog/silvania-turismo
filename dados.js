@@ -194,7 +194,7 @@ window.SITE_DATA = {
         "As Cavalhadas voltaram para ficar. E esse é o nosso presente para Silvânia e para as próximas gerações."
       ],
       info: [
-        { rotulo: "Quando",    valor: "Setembro (datas a confirmar a cada ano)" }
+        { rotulo: "Quando",    valor: "Setembro (18 e 19 de Setembro)" }
       ],
       foto: "cavalhadas-silvania.jpg"
     },
