@@ -279,19 +279,19 @@ window.SITE_DATA = {
   /* ------------------------- ONDE FICAR ------------------------------ */
   ficar: [
     { nome: "Astros Hotel", detalhe: "32 leitos, ar-condicionado, Wi-Fi, estacionamento coberto e café da manhã.",
-      endereco: "Av. Mário Ferreira, 188, Setor Central", telefone: "(62) 3332-3111", whatsapp: "(62) 998588824",
+      endereco: "Av. Mário Ferreira, 188, Setor Central", telefone: "(62) 3332-3111", whatsapp: "(62) 99858-8824",
       instagram: "hotelastros" },
     { nome: "Hotel Dom Bosco", detalhe: "26 leitos, quarto adaptado, ar-condicionado, estacionamento e café da manhã.",
-      endereco: "Av. Dom Bosco, Residencial Anchieta", telefone: "(62) 3332-1702",
+      endereco: "Av. Dom Bosco, Residencial Anchieta", telefone: "(62) 3332-1702", whatsapp: "(62) 9841-6557",
       instagram: "hoteldombosco_" },
     { nome: "Hotel Rio Vermelho", detalhe: "25 leitos, ar-condicionado ou ventilador e café da manhã.",
-      endereco: "Rua 07, nº 29, Nossa Sra. de Fátima", telefone: "(62) 3332-2318",
+      endereco: "Rua 07, nº 29, Nossa Sra. de Fátima", telefone: "(62) 3332-2318", whatsapp: "(62) 9945-8617",
       instagram: "hotel.riovermelho" },
     { nome: "Pousada Corumbá", detalhe: "10 leitos, acomodações simples, com pão e café da manhã.",
       endereco: "Av. Mário Ferreira, Centro", telefone: "(62) 3332-1403" },
     { nome: "Hotel Bonfim", detalhe: "52 apartamentos, quartos modernos e espaço para eventos. Reservas pelo WhatsApp.",
       endereco: "R. Irmã Teresinha, Setor Sul", telefone: "(62) 3900-0101", whatsapp: "(62) 3900-0101",
-      instagram: "bonfimhotel.silvania" }
+      instagram: "reserva.hotelbonfim" }
   ],
 
   /* ------------------------- COMO CHEGAR ----------------------------- */
