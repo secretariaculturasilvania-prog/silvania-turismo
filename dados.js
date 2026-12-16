@@ -21,6 +21,7 @@ window.SITE_DATA = {
   site: {
     nome: "Turismo em Silvânia",
     portal: "https://silvania.go.gov.br",
+    historia: "https://tipref.silvania.go.gov.br/touch/",   // cartão "História de Silvânia" no Acesso rápido
     enderecoPrefeitura: "Praça do Rosário, Centro — Silvânia/GO",
     responsavel: "Preencher: nome da entidade responsável por este site",
     coordenadas: "16°40′S 48°35′O",

@@ -30,7 +30,8 @@
     rota:   '<path d="M4 12h16M14 6l6 6-6 6"/>',
     camera: '<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
     video:  '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/>',
-    casa:   '<path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/>'
+    casa:   '<path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/>',
+    livro:  '<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/>'
   };
   function svg(nome) {
     return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + (ICONS[nome] || ICONS.pin) + "</svg>";
@@ -175,7 +176,7 @@
       { t: "Como chegar", h: "#chegar", i: "rota" },
       { t: "Galeria de fotos", h: "#galeria", i: "camera" },
       { t: "Vídeos", h: "#videos", i: "video" },
-      { t: "Portal da Prefeitura", h: D.site.portal, i: "casa", ext: true }
+      { t: "História de Silvânia", h: D.site.historia || D.site.portal, i: "livro", ext: true }
     ];
     $("#acesso").innerHTML = itens.map(function (x) {
       return '<a class="qa" href="' + esc(x.h) + '"' + (x.ext ? ' target="_blank" rel="noopener"' : "") + '><span class="qa__ic">' + svg(x.i) + "</span>" + esc(x.t) + "</a>";
