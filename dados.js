@@ -279,7 +279,7 @@ window.SITE_DATA = {
   /* ------------------------- ONDE FICAR ------------------------------ */
   ficar: [
     { nome: "Astros Hotel", detalhe: "32 leitos, ar-condicionado, Wi-Fi, estacionamento coberto e café da manhã.",
-      endereco: "Av. Mário Ferreira, 188, Setor Central", telefone: "(62) 3332-3111",
+      endereco: "Av. Mário Ferreira, 188, Setor Central", telefone: "(62) 3332-3111", whatsapp: "(62) 998588824",
       instagram: "hotelastros" },
     { nome: "Hotel Dom Bosco", detalhe: "26 leitos, quarto adaptado, ar-condicionado, estacionamento e café da manhã.",
       endereco: "Av. Dom Bosco, Residencial Anchieta", telefone: "(62) 3332-1702",
