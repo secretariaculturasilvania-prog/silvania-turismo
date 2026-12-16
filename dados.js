@@ -9,6 +9,7 @@
    CAMPOS OPCIONAIS de cada atrativo, restaurante e hotel:
      telefone: "(62) 3332-0000"        -> vira o botão "Ligar agora"
      whatsapp: "(62) 99999-9999"       -> vira o botão do WhatsApp
+     instagram: "usuario_do_perfil"    -> vira o botão do Instagram (só o nome do perfil, sem @)
      email:    "contato@exemplo.com"   -> só nos atrativos
      lat: "-00.0000", lng: "-00.0000"  -> localização exata no mapa (use a coordenada real)
      mapa: "https://maps.app.goo.gl/..." -> ou cole o link do Google Maps (tem prioridade)
@@ -194,7 +195,7 @@ window.SITE_DATA = {
         "As Cavalhadas voltaram para ficar. E esse é o nosso presente para Silvânia e para as próximas gerações."
       ],
       info: [
-        { rotulo: "Quando",    valor: "Setembro (18 e 19 de Setembro)" }
+        { rotulo: "Quando",    valor: "Setembro (datas a confirmar a cada ano)" }
       ],
       foto: "cavalhadas-silvania.jpg"
     },
@@ -284,7 +285,10 @@ window.SITE_DATA = {
     { nome: "Hotel Rio Vermelho", detalhe: "25 leitos, ar-condicionado ou ventilador e café da manhã.",
       endereco: "Rua 07, nº 29, Nossa Sra. de Fátima", telefone: "(62) 3332-2318" },
     { nome: "Pousada Corumbá", detalhe: "10 leitos, acomodações simples, com pão e café da manhã.",
-      endereco: "Av. Mário Ferreira, Centro", telefone: "(62) 3332-1403" }
+      endereco: "Av. Mário Ferreira, Centro", telefone: "(62) 3332-1403" },
+    { nome: "Hotel Bonfim", detalhe: "52 apartamentos, quartos modernos e espaço para eventos. Reservas pelo WhatsApp.",
+      endereco: "R. Irmã Teresinha, Setor Sul", telefone: "(62) 3900-0101", whatsapp: "(62) 3900-0101",
+      instagram: "bonfimhotel.silvania" }
   ],
 
   /* ------------------------- COMO CHEGAR ----------------------------- */

@@ -45,6 +45,8 @@
   function digitos(t) { return String(t || "").replace(/\D/g, ""); }
   function tel(t) { return "tel:+55" + digitos(t); }
   function wa(t) { return "https://wa.me/55" + digitos(t); }
+  /* Instagram: aceita só o usuário (ex.: "hotelx") ou o link completo */
+  function igUrl(v) { v = String(v).trim(); return /^https?:\/\//i.test(v) ? v : "https://www.instagram.com/" + v.replace(/^@/, "").replace(/\/+$/, ""); }
   /* Prioridade do mapa: link "mapa" > "lat" e "lng" > busca pelo nome/endereço */
   function mapaUrl(o, consulta) {
     if (o.mapa) return o.mapa;
@@ -236,6 +238,7 @@
     var links = [];
     if (x.telefone) links.push('<a href="' + tel(x.telefone) + '">' + esc(x.telefone) + "</a>");
     if (x.whatsapp) links.push('<a href="' + wa(x.whatsapp) + '" target="_blank" rel="noopener">WhatsApp</a>');
+    if (x.instagram) links.push('<a href="' + esc(igUrl(x.instagram)) + '" target="_blank" rel="noopener">Instagram</a>');
     links.push('<a href="' + esc(mapaUrl(x, x.nome + " " + (x.endereco || "") + " Silvânia GO")) + '" target="_blank" rel="noopener">Ver no mapa</a>');
     return '<article class="card item"><h3>' + esc(x.nome) + "</h3>" +
       (tipo ? '<span class="tipo">' + esc(tipo) + "</span>" : "") +

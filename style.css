@@ -253,3 +253,6 @@ body.hc .btn--wa{background:#fff;color:#000}
 body.hc .thumb{background:#111}
 body.hc .chegar__card{background:#000;border:2px solid #ffe600}
 body.hc .det aside{background:#000}
+
+.item .meta a{white-space:nowrap}
+.item .meta .sep::after{content:"\200B"}
