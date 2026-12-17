@@ -270,7 +270,11 @@ window.SITE_DATA = {
       endereco: "GO-010", telefone: "(62) 3332-9017" },
     { nome: "Galetos", tipo: "Churrasquinho, porções e bebidas diversas",
       telefone: "(62) 99996-6613",
-      mapa: "https://maps.app.goo.gl/1mz4FSATUDSui9gi7" }
+      mapa: "https://maps.app.goo.gl/1mz4FSATUDSui9gi7" },
+    { nome: "Churrascaria Moretto", tipo: "Churrasco",
+      detalhe: "Almoço de terça a domingo, 11h às 14h. Sábado e domingo: rodízio de costela e picanha.",
+      whatsapp: "(66) 99259-2020", instagram: "churrascaria.moretto",
+      mapa: "https://maps.app.goo.gl/ysUYL4BBSKoPqz139" }
   ],
 
   /* ------------------------- ONDE FICAR ------------------------------ */
