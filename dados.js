@@ -96,7 +96,7 @@ window.SITE_DATA = {
     },
     {
       id: "estacao-ferroviaria",
-      nome: "Estação Ferroviária (Caturama)",
+      nome: "Estação Ferroviária (Silvânia)",
       categoria: "patrimonio",
       resumo: "Inaugurada em 1930 com a Estrada de Ferro de Goiás, hoje abriga o acervo histórico e cultural da cidade.",
       descricao: [
