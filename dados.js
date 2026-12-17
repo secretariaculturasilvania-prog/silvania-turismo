@@ -274,7 +274,10 @@ window.SITE_DATA = {
     { nome: "Churrascaria Moretto", tipo: "Churrasco",
       detalhe: "Almoço de terça a domingo, 11h às 14h. Sábado e domingo: rodízio de costela e picanha.",
       whatsapp: "(66) 99259-2020", instagram: "churrascaria.moretto",
-      mapa: "https://maps.app.goo.gl/ysUYL4BBSKoPqz139" }
+      mapa: "https://maps.app.goo.gl/ysUYL4BBSKoPqz139" },
+    { nome: "Recanto do Sabor",
+      endereco: "Rua 8, Qd. 17, nº 310, Nossa Sra. de Fátima", telefone: "(62) 99800-3366",
+      instagram: "restaurante.recantodo_sabor", mapa: "https://maps.app.goo.gl/HsVCrG6ARHna77BL8" }
   ],
 
   /* ------------------------- ONDE FICAR ------------------------------ */
