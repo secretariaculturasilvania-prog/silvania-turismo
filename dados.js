@@ -257,12 +257,6 @@ window.SITE_DATA = {
       endereco: "Rua Xavier de Almeida, Centro", telefone: "(62) 3332-3015" },
     { nome: "Restaurante Familiar", tipo: "Comida variada",
       endereco: "Av. Dom Bôsco, Nossa Sra. de Fátima", telefone: "(62) 3332-3337" },
-    { nome: "Villa Bistrô", tipo: "Cafés especiais, cervejas artesanais e pratos à la carte",
-      endereco: "Rua Senador Canedo, Centro", telefone: "(62) 98546-5084" },
-    { nome: "Italiani's Gourmet", tipo: "Massas",
-      endereco: "Rua Senador Canedo", telefone: "(62) 99962-7179" },
-    { nome: "Malttus", tipo: "Pratos à la carte",
-      endereco: "Praça do Rosário", telefone: "(62) 99629-6611" },
     { nome: "Simprão Caldos", tipo: "Caldos, hambúrgueres, crepes, tapiocas e sucos",
       detalhe: "Quarta a segunda, 19h às 23h.",
       endereco: "Rua 06, nº 125, Nossa Sra. de Fátima", telefone: "(62) 99996-0371" },
@@ -273,7 +267,10 @@ window.SITE_DATA = {
     { nome: "LS Pizzaria", tipo: "Pizzas salgadas e doces",
       endereco: "Av. Padre Leandro Caliman", telefone: "(62) 99998-3070" },
     { nome: "Restaurante e Lanchonete Quilombo", tipo: "Salgados, bolos, pamonha e pratos salgados",
-      endereco: "GO-010", telefone: "(62) 3332-9017" }
+      endereco: "GO-010", telefone: "(62) 3332-9017" },
+    { nome: "Galetos", tipo: "Churrasquinho, porções e bebidas diversas",
+      telefone: "(62) 99996-6613",
+      mapa: "https://maps.app.goo.gl/1mz4FSATUDSui9gi7" }
   ],
 
   /* ------------------------- ONDE FICAR ------------------------------ */
